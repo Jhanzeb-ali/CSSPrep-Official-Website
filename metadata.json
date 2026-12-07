@@ -1,0 +1,6 @@
+{
+  "name": "CSSPrep",
+  "description": "Pakistan's AI-powered all-in-one preparation platform for the FPSC CSS Written Examination and MPT Screening Test.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
