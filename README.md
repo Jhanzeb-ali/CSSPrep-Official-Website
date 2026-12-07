@@ -40,6 +40,20 @@ npm run build
 npm start
 ```
 
+## Deploying to Vercel (via GitHub)
+
+1. Push your repository changes to GitHub.
+2. Open [Vercel](https://vercel.com), click **Add New Project**, and import your GitHub repository.
+3. Verify these Project Settings (auto-configured via `vercel.json`):
+   - **Framework Preset**: `Vite`
+   - **Root Directory**: `./`
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+   - **Install Command**: `npm install`
+   - **Node.js Version**: `22.x`
+   - **Environment Variables**: None required (`.vercel.app` host is detected automatically for `robots.txt` and `sitemap.xml`)
+4. Click **Deploy** — live Google Play ratings (`/api/playstore-stats`), `robots.txt`, `sitemap.xml`, and direct `CSSPrep-v1.3.0.apk` downloads work automatically.
+
 ---
 
 ## Official Links & Support
